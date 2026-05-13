@@ -1,0 +1,40 @@
+/* General styling for the Privacy page */
+.privacy-page {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* Styling for each section within the privacy policy */
+.privacy-section {
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+/* Heading styling with increased font size and bold weight */
+.privacy-section h3 {
+  color: #a30000;
+  font-weight: bold; /* Set font weight to bold */
+  font-size: 1.5rem; /* Increased font size */
+}
+
+/* Paragraph text styling */
+.privacy-section p {
+  font-size: 1.1rem; /* Slightly larger font size */
+  font-weight: bold; /* Set font weight to bold */
+  line-height: 1.6;
+}
+
+/* List styling within each section */
+.privacy-section ul {
+  list-style-type: disc;
+  margin-left: 2rem;
+  font-size: 1.1rem; /* Slightly larger font size */
+  font-weight: bold; /* Set font weight to bold */
+}
+
+.privacy-section li {
+  margin-bottom: 0.5rem;
+}

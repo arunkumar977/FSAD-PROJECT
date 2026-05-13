@@ -1,0 +1,23 @@
+.main-content {
+  text-align: center;
+  padding: 2rem;
+}
+
+.cta-button, .secondary-button {
+  margin: 1rem;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.cta-button {
+  background-color: crimson;
+  color: white;
+}
+
+.secondary-button {
+  background-color: #555;
+  color: white;
+}

@@ -1,0 +1,63 @@
+.static-page {
+  min-height: 100vh;
+  background: #f9f9f9; /* Clean, neutral background */
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Arial', sans-serif; /* Clean, modern font */
+}
+
+.content {
+  flex: 1;
+  padding: 3rem 6rem; /* Increased padding for a spacious feel */
+  max-width: 1000px; /* Slightly larger max width */
+  margin: 0 auto;
+}
+
+.content h1, .content h3 {
+  color: #a30000; /* Keep header color consistent */
+  font-size: 2.5rem; /* Increase font size for headings */
+  font-weight: bold; /* Bold headings for emphasis */
+}
+
+.content p {
+  font-size: 1.2rem; /* Increased font size for body text */
+  line-height: 1.8; /* Improved readability with more line height */
+  font-weight: normal; /* Regular weight for body text */
+  margin-bottom: 1.5rem; /* More space after paragraphs */
+}
+
+.content ul {
+  padding-left: 1.5rem;
+  list-style-type: disc;
+  font-size: 1.2rem; /* Larger font size for list items */
+  font-weight: normal; /* Regular weight for list items */
+  margin-bottom: 1.5rem; /* More space after lists */
+}
+
+.content li {
+  margin-bottom: 1rem; /* Added space between list items */
+}
+
+/* Optional styling for sections or about details */
+.content section {
+  margin-bottom: 3rem; /* More spacing between sections */
+  border-bottom: 2px solid #ddd; /* Subtle section divider */
+  padding-bottom: 2rem; /* Padding at the bottom of each section */
+}
+
+/* Make the content responsive */
+@media (max-width: 768px) {
+  .content {
+    padding: 2rem; /* Reduce padding on smaller screens */
+    max-width: 100%; /* Full width for small screens */
+  }
+
+  .content h1 {
+    font-size: 2rem; /* Slightly smaller font size on small screens */
+  }
+
+  .content h3 {
+    font-size: 1.8rem; /* Slightly smaller h3 font on small screens */
+  }
+}
